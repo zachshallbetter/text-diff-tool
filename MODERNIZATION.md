@@ -27,12 +27,6 @@ This document contains potential future enhancements. Most core modern features 
 
 ## Current Status
 
-The tool is **production-ready** with:
-
-- Modern React frontend
-- Comprehensive REST API
-- Semantic analysis capabilities
-- Real-time streaming support
-- Security and performance optimizations
+The tool works as described in the README. It has no tests, no authentication and in-memory-only caching.
 
 See [README.md](./README.md) for complete feature list and documentation.

@@ -49,8 +49,8 @@ Current implementation status of the Text Diff Tool.
 - **Redis Caching** - Distributed caching (requires Redis server)
 - **WebSocket** - Real-time collaboration
 - **GraphQL API** - Flexible querying
-- **Virtual Scrolling** - Enhanced for 100k+ line diffs
-- **Testing Suite** - Comprehensive test coverage
+- **Virtual Scrolling** - Not implemented; needed for very large diffs
+- **Testing Suite** - There are no tests yet
 
 ## 📊 Statistics
 
@@ -58,4 +58,3 @@ Current implementation status of the Text Diff Tool.
 - **Frontend Components**: 6 React components
 - **API Endpoints**: 9 endpoints
 - **Features Completed**: 20+ major features
-- **Production Ready**: ✅ Yes
