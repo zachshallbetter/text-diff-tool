@@ -1,11 +1,19 @@
 # text-diff-tool
 
-**Compare text from the browser, command line, or your own application.** The React UI, CLI, and Express API share a TypeScript diff core that reports additions, removals, and changes.
+**Compare text from a browser, the command line, or your own application.** The React UI, CLI, and Express API use one TypeScript diff engine for additions, removals, and changes.
 
-[![CI](https://github.com/zachshallbetter/text-diff-tool/actions/workflows/ci.yml/badge.svg)](https://github.com/zachshallbetter/text-diff-tool/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![CI](https://github.com/zachshallbetter/text-diff-tool/actions/workflows/ci.yml/badge.svg)](https://github.com/zachshallbetter/text-diff-tool/actions/workflows/ci.yml) <br>
+[![license](https://img.shields.io/badge/license-MIT-007ec6)](LICENSE) [![package](https://img.shields.io/badge/package-1.0.0-1bb39c)](package.json)
 
-It is a small personal project, version 1.0.0, and is not published to npm.
+> This project runs from source and is not published to npm.
+
+## How text reaches the diff engine
+
+The browser sends requests to Express. The CLI and library call the diff engine directly.
+
+![How text reaches the diff engine. The browser sends requests to Express. The CLI and library call the diff engine directly.](docs/diagrams/diff-entry-points/overview-dark.png)
+
+[Source and refresh command](docs/diagrams/diff-entry-points/README.md) · [GitHub Next Projections](https://github.com/githubnext/projections)
 
 ## Install
 

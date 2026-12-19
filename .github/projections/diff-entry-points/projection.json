@@ -1,0 +1,23 @@
+{
+  "id": "diff-entry-points",
+  "title": "How text reaches the diff engine",
+  "extractor": {
+    "command": [
+      "python3",
+      ".github/projections/diff-entry-points/extract.py"
+    ],
+    "sources": [
+      "src/frontend/hooks/useDiff.ts",
+      "src/server.ts",
+      "src/cli.ts",
+      "src/index.ts",
+      "src/core.ts"
+    ]
+  },
+  "renderer": "dag",
+  "presentation": {
+    "rendererOptions": {
+      "colorBy": "kind"
+    }
+  }
+}
