@@ -1,6 +1,9 @@
 # text-diff-tool
 
-A text diff tool with three front ends over one TypeScript core: a command-line program, an Express server with a REST API and OpenAPI docs, and a React web UI with a Monaco editor. It compares two texts by line, word, character, sentence or paragraph and reports additions, removals and modified lines. Texts can optionally be scored for similarity.
+**Compare text from the browser, command line, or your own application.** The React UI, CLI, and Express API share a TypeScript diff core that reports additions, removals, and changes.
+
+[![CI](https://github.com/zachshallbetter/text-diff-tool/actions/workflows/ci.yml/badge.svg)](https://github.com/zachshallbetter/text-diff-tool/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 It is a small personal project, version 1.0.0, and is not published to npm.
 
